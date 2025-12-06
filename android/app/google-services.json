@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "429774943138",
+    "project_id": "autohelp-c025f",
+    "storage_bucket": "autohelp-c025f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:429774943138:android:9961bf6fd5454024c678fb",
+        "android_client_info": {
+          "package_name": "com.example.auto_help"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "429774943138-6ho8uaqveo4ijh8pjs824sm0ho9dvtkl.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyACu-ulEOfecOoBsjWe5uenVNu7-pg462s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "429774943138-6ho8uaqveo4ijh8pjs824sm0ho9dvtkl.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "429774943138-plu053vla6u8vurbrbgmccufr5lpv56k.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.autoHelp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
